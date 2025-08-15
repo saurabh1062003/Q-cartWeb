@@ -1,0 +1,57 @@
+#container{
+       width: 1000px;
+       height: 500px;
+       background-color: aqua;
+       margin: auto;
+       display: flex;
+}
+b{
+       font-size: 27px;
+}
+#cartContent{
+       width: 1000px;
+       height: 580px;
+       background-color: rgb(177, 177, 221);
+       padding-top: 30px;
+}
+#price{
+       font-size: 20px;
+}
+#Addbut{
+        background-color: rgb(46, 230, 10);
+
+       margin-top: 22px;
+       margin-left: 415px;
+       border-radius: 9px;
+       width: 120px;
+       height: 40px;
+}
+#main{
+       padding-top: 30px;
+       display: flex;
+
+}
+
+img{
+       width: 300px;
+       height: 300px;
+}
+.h11{
+       justify-content: center;
+       margin-top: 0px;
+       text-align: center;
+}
+button{
+       background-color: brown;
+
+       margin-top: 80px;
+       margin-left: 670px;
+       width: 120px;
+       height: 40px;
+}
+button:hover{
+       background-color: green;
+}
+h2{
+       padding-left: 290px;
+}
